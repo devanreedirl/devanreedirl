@@ -22,4 +22,8 @@
 ; : erm . . . if I'm on ponytown i would be with my party in spawn or ..uhm idk anywhere actually bru.
 
 
-: : dni .. any ex friends ( HVY DNI ) , pro/dark shippers, toon x handler shippers yuck .. 
+: : dni , pro/dark shippers, toon x handler shippers yuck .. 
+
+: : iwvecaution , scraps kin dbls .. old friends , anyone i RARELY know in my friends list I'm sorry .....
+
+( heads up ) , i might act a bit sour or kinda ignore friends on accident, PLEASE tell me if u feel some type of way abt that I'll try to fix myself : ( I don't want u to think I'm being rude , PLEASEEE say something please please thanks. I never intend to hurt my friends feelings in any type of way.
