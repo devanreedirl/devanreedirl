@@ -6,7 +6,7 @@
 
 
 
-![image alt](https://64.media.tumblr.com/3b942176e7081cfb7ca0743ccc66fd88/74f663630504c132-a6/s250x400/65d94d3b5badf1340f4e5e0a5d3ff80b349061ec.pnj) . ʟ-001 ʜᴀɴᴅʟᴇʀ
+![image alt](https://64.media.tumblr.com/3b942176e7081cfb7ca0743ccc66fd88/74f663630504c132-a6/s250x400/65d94d3b5badf1340f4e5e0a5d3ff80b349061ec.pnj) ${texts{\color{#e4c8be}likely to pick up. ʟ-001 ʜᴀɴᴅʟᴇʀ
 
 
 
@@ -20,3 +20,6 @@
 
   
 ; : erm . . . if I'm on ponytown i would be with my party in spawn or ..uhm idk anywhere actually bru.
+
+
+: : dni .. any ex friends ( HVY DNI ) , pro/dark shippers, toon x handler shippers yuck .. 
