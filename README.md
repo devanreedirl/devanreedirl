@@ -27,3 +27,6 @@
 : : iwvecaution , scraps kin dbls .. old friends , anyone i RARELY know in my friends list I'm sorry .....
 
 ( heads up ) , i might act a bit sour or kinda ignore friends on accident, PLEASE tell me if u feel some type of way abt that I'll try to fix myself : ( I don't want u to think I'm being rude , PLEASEEE say something please please thanks. I never intend to hurt my friends feelings in any type of way.
+
+
+: : freely block me if you can't stand me or my friends humor , do NOT come up to me and my friends saying "oh you guys are this!! you guys are that!!" just block me. thanks !! 
