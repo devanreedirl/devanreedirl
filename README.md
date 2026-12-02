@@ -29,6 +29,6 @@
 ( heads up ) , i might act a bit sour or kinda ignore friends on accident, PLEASE tell me if u feel some type of way abt that I'll try to fix myself : ( I don't want u to think I'm being rude , PLEASEEE say something please please thanks. I never intend to hurt my friends feelings in any type of way.
 
 
-: : freely block me if you can't stand me or my friends humor , do NOT come up to me and my friends saying "oh you guys are this!! you guys are that!!" just block me. thanks !! 
+: : freely block me if you can't stand me or my friends humor or stand us in general please , do NOT come up to me and my friends saying "oh you guys are this!! you guys are that!!" just block me. thanks !! 
 
 ![image_alt](https://64.media.tumblr.com/d4d7f802da346e09b23bbf3e2189f8a7/c35e83c80ef4a36a-16/s400x600/ef2d6343476a162efc32b0c5ea62702bea77fba0.pnj)
